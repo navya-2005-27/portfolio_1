@@ -96,7 +96,7 @@ export default function Hero() {
     },
     {
       icon: Linkedin,
-      href: "https://www.linkedin.com/in/punith-m-u-4677a0365",
+      href: "https://www.linkedin.com/in/punith-m-u-4677a0365/",
       label: "LinkedIn",
     },
     {

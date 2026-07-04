@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, ArrowUp } from "lucide-react";
+import { Github, Linkedin, Mail, ArrowUp, ExternalLink } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,8 +11,13 @@ export default function Footer() {
     },
     {
       icon: Linkedin,
-      href: "https://www.linkedin.com/in/punith-m-u-4677a0365",
+      href: "https://www.linkedin.com/in/punith-m-u-4677a0365/",
       label: "LinkedIn",
+    },
+    {
+      icon: ExternalLink,
+      href: "https://punithmu.netlify.app/",
+      label: "Portfolio",
     },
     {
       icon: Mail,

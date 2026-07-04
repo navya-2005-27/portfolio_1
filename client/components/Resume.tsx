@@ -1,6 +1,9 @@
 import { Download, Award, BookOpen, Code2 } from "lucide-react";
 
 export default function Resume() {
+  const linkedInUrl = "https://www.linkedin.com/in/punith-m-u-4677a0365/";
+  const portfolioUrl = "https://punithmu.netlify.app/";
+
   const education = [
     {
       degree: "Bachelor of Science in Computer Science",
@@ -71,6 +74,27 @@ export default function Resume() {
                   <Download className="w-5 h-5 group-hover:translate-y-1 transition-transform" />
                   Download Resume
                 </a>
+                <div className="flex flex-wrap items-center justify-center gap-3 pt-1 text-sm">
+                  <a
+                    href={linkedInUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cursor="link"
+                    className="text-primary hover:text-primary/80 transition-colors"
+                  >
+                    LinkedIn
+                  </a>
+                  <span className="text-muted-foreground">•</span>
+                  <a
+                    href={portfolioUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cursor="link"
+                    className="text-primary hover:text-primary/80 transition-colors"
+                  >
+                    Portfolio
+                  </a>
+                </div>
                 <p className="text-xs text-muted-foreground">
                   Updated: {new Date().getFullYear()}
                 </p>
